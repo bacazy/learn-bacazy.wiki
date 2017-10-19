@@ -1,1 +1,3 @@
-Welcome to the learn-bacazy wiki!
+```java
+class name
+```
